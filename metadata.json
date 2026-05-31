@@ -1,0 +1,6 @@
+{
+  "name": "DrinkVerse",
+  "description": "DrinkVerse is a premium futuristic e-commerce store offering neon-glowing, functional, and energy-dense cybernetic drinks with an immersive, glassmorphic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
